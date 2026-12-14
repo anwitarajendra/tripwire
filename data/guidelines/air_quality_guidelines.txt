@@ -1,0 +1,7 @@
+The Air Quality Index (AQI) summarises pollution levels. In the Indian scale, 0 to 100 is good to satisfactory, 101 to 200 is moderate, 201 to 300 is poor, 301 to 400 is very poor and above 400 is severe.
+
+When AQI is poor or worse, limit outdoor exercise, keep windows closed during peak traffic hours and use a well-fitted N95 mask outdoors.
+
+Children, older adults, pregnant women and people with asthma or heart disease should stay indoors on high pollution days and keep prescribed medicines within reach.
+
+Indoor air can be improved by avoiding burning incense, wood or waste indoors, wet mopping instead of dry sweeping, and using an air purifier if available.
